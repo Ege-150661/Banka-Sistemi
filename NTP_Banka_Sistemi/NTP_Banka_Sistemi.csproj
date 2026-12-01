@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{580705B5-793E-4A87-B543-23E8AFDB817D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>NTP_Banka_Sistemi</RootNamespace>
+    <AssemblyName>NTP_Banka_Sistemi</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAnaSayfa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAnaSayfa.Designer.cs">
+      <DependentUpon>frmAnaSayfa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="I_islem_Ara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="I_islem_Ara.Designer.cs">
+      <DependentUpon>I_islem_Ara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="I_islem_Listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="I_islem_Listele.Designer.cs">
+      <DependentUpon>I_islem_Listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="K_Kart_Ara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="K_Kart_Ara.Designer.cs">
+      <DependentUpon>K_Kart_Ara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="K_Kart_Ekle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="K_Kart_Ekle.Designer.cs">
+      <DependentUpon>K_Kart_Ekle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="K_Kart_Guncelle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="K_Kart_Guncelle.Designer.cs">
+      <DependentUpon>K_Kart_Guncelle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="K_Kart_Listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="K_Kart_Listele.Designer.cs">
+      <DependentUpon>K_Kart_Listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="K_Kart_Sil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="K_Kart_Sil.Designer.cs">
+      <DependentUpon>K_Kart_Sil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Ara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Ara.Designer.cs">
+      <DependentUpon>M_Musteri_Ara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Ekle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Ekle.Designer.cs">
+      <DependentUpon>M_Musteri_Ekle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Guncelle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Guncelle.Designer.cs">
+      <DependentUpon>M_Musteri_Guncelle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Listele.Designer.cs">
+      <DependentUpon>M_Musteri_Listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Sil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Sil.Designer.cs">
+      <DependentUpon>M_Musteri_Sil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PT_Transfer_Ara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PT_Transfer_Ara.Designer.cs">
+      <DependentUpon>PT_Transfer_Ara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PT_Transfer_Listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PT_Transfer_Listele.Designer.cs">
+      <DependentUpon>PT_Transfer_Listele.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAnaSayfa.resx">
+      <DependentUpon>frmAnaSayfa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="I_islem_Ara.resx">
+      <DependentUpon>I_islem_Ara.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="I_islem_Listele.resx">
+      <DependentUpon>I_islem_Listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="K_Kart_Ara.resx">
+      <DependentUpon>K_Kart_Ara.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="K_Kart_Ekle.resx">
+      <DependentUpon>K_Kart_Ekle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="K_Kart_Guncelle.resx">
+      <DependentUpon>K_Kart_Guncelle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="K_Kart_Listele.resx">
+      <DependentUpon>K_Kart_Listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="K_Kart_Sil.resx">
+      <DependentUpon>K_Kart_Sil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Ara.resx">
+      <DependentUpon>M_Musteri_Ara.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Ekle.resx">
+      <DependentUpon>M_Musteri_Ekle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Guncelle.resx">
+      <DependentUpon>M_Musteri_Guncelle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Listele.resx">
+      <DependentUpon>M_Musteri_Listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Sil.resx">
+      <DependentUpon>M_Musteri_Sil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="PT_Transfer_Ara.resx">
+      <DependentUpon>PT_Transfer_Ara.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PT_Transfer_Listele.resx">
+      <DependentUpon>PT_Transfer_Listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
